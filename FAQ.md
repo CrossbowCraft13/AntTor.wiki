@@ -14,7 +14,7 @@ No. AntTor is *inspired by* Tor's architecture and philosophy, but it's a separa
 
 ## Is AntTor a VPN?
 
-Not in the traditional sense. A VPN routes your traffic through a centralized provider you have to trust. AntTor is decentralized — no single operator carries the network, and traffic travels through multiple independent nodes that each see only part of the picture.
+Not in the traditional sense. A VPN routes your traffic through a centralized provider you have to trust. AntTor is decentralized — no single operator carries the network, and traffic travels through multiple independent nodes that each see only part of the picture. It installs onto the system and routes all traffic through it, so technically.
 
 ## Do I need to contribute to use AntTor?
 
@@ -26,7 +26,7 @@ Yes. The core network is intended to remain free to use — no premium privacy t
 
 ## Is AntTor anonymous?
 
-AntTor is designed for *privacy*, not absolute anonymity. It will never claim to provide magical or complete anonymity — traffic correlation, compromised nodes, endpoint behavior, and user mistakes can still exist. The project's threat model will explicitly document what AntTor protects against, what protection is conditional, and what it cannot protect against.
+AntTor is designed for *privacy*, not absolute anonymity. It will never claim to provide magical or complete anonymity — traffic correlation, compromised nodes (although few), endpoint behavior, and user mistakes can still exist. However, the project aims to hit 99% privacy with every release. The project's threat model will explicitly document what AntTor protects against, what protection is conditional, and what it cannot protect against.
 
 ## What can I use AntTor for?
 
