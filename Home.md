@@ -31,6 +31,7 @@ The routing layer answers *"how does this communication travel privately?"* The 
 | [🛡️ Exit Nodes & the Retrieval Shield](Exit-Nodes) | The most exposed role in the network, and how AntTor makes exits safer |
 | [🛡️ Node Auditing, Reputation & Exit Verification](Audit-System) | How the network monitors itself without a central authority |
 | [🧅 Running AntTor Alongside Tor](AntTor-with-Tor) | Coexistence mode for operators who already run a Tor relay |
+| [📱 Platforms & Devices](Platforms-and-Devices) | AntTor installs on anything — phones, laptops, routers, NAS, and servers |
 
 ---
 
@@ -43,6 +44,10 @@ These topics are on the roadmap and will land here as they're written:
 - 🧩 **Node Roles** — client, relay, cache, exit, and bridge
 - 🧬 **Distributed Data Layer** — chunking, content addressing, and Merkle verification
 - 📺 **Streaming & Failure Recovery**
+- 🚀 **Quick Start & Installation** — getting AntTor running on any device
+- 🖥️ **Node Operator Guide** — running relays, caches, and exits responsibly
+- 📊 **Performance & Benchmarks** — measuring the privacy/performance tradeoffs
+- ❓ **FAQ** — how AntTor compares to Tor, VPNs, and I2P
 - 🛠️ **Development Roadmap**
 
 ---
